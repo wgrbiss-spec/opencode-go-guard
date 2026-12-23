@@ -1,0 +1,15 @@
+{
+  "name": "opencode-go-guard",
+  "version": "0.2.0",
+  "description": "Guarda de provedor: sessao no provedor opencode (saldo) com modelo equivalente no OpenCode Go e trocada para o Go antes do envio; retentativa com backoff em quota/rede/429/5xx e recuperacao pos-falha por evento (troca de provedor + reenvio unico quando nada foi executado). Fail-open: qualquer erro interno e ignorado.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": ["index.js"],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "license": "MIT"
+}
