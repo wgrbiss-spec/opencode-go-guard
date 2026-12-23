@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-23 (publicação no GitHub)
+
+- **Decisão/alteração:** repositório público criado no GitHub como `wgrbiss-spec/opencode-go-guard` e branch `main` enviada (`push` com credencial apenas na requisição, sem token gravado no remote). Conteúdo remoto conferido via API (7 arquivos da raiz). Esta entrada registra a publicação; nenhum código alterado.
+- **Motivo:** pedido do usuário para publicar o guard no GitHub após o preparo (anonimização, LICENSE, `git init`).
+- **Arquivos afetados:** `opencode-go-guard-v0.2.0/CHANGELOG.md` (esta entrada); repositório remoto `wgrbiss-spec/opencode-go-guard` (branch `main`).
+- **Limitações:** credencial usada na publicação foi exposta na conversa e deve ser revogada/rotacionada pelo usuário; pushes futuros exigem nova autenticação (`gh` ou token/SSH).
+
 ## 2026-12-23 (preparo para publicação no GitHub: caminhos anonimizados, LICENSE, git init)
 
 - **Decisão/alteração:** preparo da pasta para publicação: (1) caminhos absolutos com o nome do usuário removidos — `README.md` passou a usar `~/.config/opencode/plugins/opencode-go-guard` e as duas menções históricas neste CHANGELOG passaram a `~`/`~/002/opencode_WORKSPACE`; (2) criado `LICENSE` (texto MIT correspondente ao campo `license` do `package.json`); (3) `git init` na pasta, branch `main` e arquivos no stage (`git add -A`, `node_modules` fora pelo `.gitignore`). Nenhum commit ainda: a máquina não tem `user.name`/`user.email` do usuário (sem `~/.gitconfig`; a única identidade encontrada em outro repo local é de terceiro e não foi usada). Criação do repositório remoto/push não executados: CLI `gh` não instalada nesta máquina.
